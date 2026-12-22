@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover YogaSession – yoga, wellness, retreats and mindful living.">
+  <title>YogaSession | Yoga, Retreats & Wellness</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #29372f;
+      background: #faf9f5;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #faf9f5;
+    }
+
+    .logo {
+      font-family: Georgia, serif;
+      font-size: 30px;
+      color: #405b48;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: #405044;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 14px;
+    }
+
+    .hero {
+      min-height: 570px;
+      padding: 100px 10%;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(120deg, #dce8dc, #f1e9d9);
+    }
+
+    .hero-content {
+      max-width: 680px;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+      color: #627b63;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(42px, 6vw, 72px);
+      line-height: 1.12;
+      font-weight: normal;
+      margin-bottom: 24px;
+      color: #344b3b;
+    }
+
+    .hero p {
+      max-width: 550px;
+      font-size: 18px;
+      margin-bottom: 32px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 15px 28px;
+      background: #49664f;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      margin: 5px 8px 5px 0;
+      font-size: 14px;
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: #405b48;
+      border: 1px solid #49664f;
+    }
+
+    section {
+      padding: 85px 10%;
+      text-align: center;
+    }
+
+    section h2 {
+      font-family: Georgia, serif;
+      font-size: 38px;
+      font-weight: normal;
+      color: #405b48;
+      margin-bottom: 20px;
+    }
+
+    .intro {
+      max-width: 750px;
+      margin: auto;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      margin-top: 45px;
+      text-align: left;
+    }
+
+    .card {
+      background: white;
+      padding: 32px;
+      border-radius: 8px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    }
+
+    .card h3 {
+      font-family: Georgia, serif;
+      font-size: 24px;
+      color: #405b48;
+      margin-bottom: 12px;
+    }
+
+    .retreat {
+      background: #e8eee5;
+    }
+
+    footer {
+      background: #344b3b;
+      color: white;
+      text-align: center;
+      padding: 35px 15px;
+    }
+
+    footer p {
+      margin: 6px;
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav a {
+        margin: 0 7px;
+      }
+
+      .hero {
+        padding: 75px 8%;
+      }
+
+      section {
+        padding: 60px 8%;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">YogaSession</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#retreats">Retreats</a>
+      <a href="#wellness">Wellness</a>
+      <a href="https://yogasession.uk">Shop</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="hero-content">
+        <div class="eyebrow">Yoga • Wellness • Mindful Living</div>
+        <h1>Find your balance. Discover your journey.</h1>
+        <p>
+          Welcome to YogaSession. Explore yoga, discover inspiring
+          retreats and bring more balance, movement and mindfulness
+          into everyday life.
+        </p>
+        <a class="button" href="https://yogasession.uk">
+          Explore Our Shop
+        </a>
+        <a class="button secondary" href="#retreats">
+          Discover Retreats
+        </a>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="intro">
+        <div class="eyebrow">Welcome to YogaSession</div>
+        <h2>A more mindful way of living</h2>
+        <p>
+          Yoga is more than movement. It is an opportunity to reconnect
+          with yourself, develop strength and flexibility, and find
+          space for calm in a busy world.
+        </p>
+      </div>
+    </section>
+
+    <section id="wellness">
+      <div class="eyebrow">Explore YogaSession</div>
+      <h2>Discover what inspires you</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Yoga & Practice</h3>
+          <p>
+            Explore yoga, breathing techniques, mindful movement
+            and ways to develop your personal practice.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Yoga Retreats</h3>
+          <p>
+            Discover opportunities to relax, recharge and
+            experience inspiring destinations.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Yoga Lifestyle</h3>
+          <p>
+            Discover yoga accessories, wellness essentials
+            and products to support your journey.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="retreat" id="retreats">
+      <div class="intro">
+        <div class="eyebrow">Travel • Relax • Reconnect</div>
+        <h2>Discover Yoga Retreats</h2>
+        <p>
+          Escape the everyday and explore opportunities to practise
+          yoga, discover new places and enjoy meaningful experiences.
+        </p>
+        <br>
+        <a class="button" href="https://yogasession.uk">
+          Explore YogaSession
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>YogaSession</strong></p>
+    <p>Yoga • Retreats • Wellness • Lifestyle</p>
+    <p>© 2026 YogaSession. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
